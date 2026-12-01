@@ -1,0 +1,27 @@
+{
+  "_comment": "Mainnet template. Fill in the production node and Ethereum mainnet USDC before use; nothing in the code changes.",
+  "network": "eip155:1",
+  "chainId": 1,
+  "networkLabel": "Ethereum mainnet",
+  "testnet": false,
+  "boundary": "Mainnet: payments are real USDC.",
+  "usdc": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+  "usdcSymbol": "USDC",
+  "node": "https://<production-telegraph-node>",
+  "rpc": "https://ethereum-rpc.publicnode.com",
+  "explorer": "https://etherscan.io",
+  "maxPerCallUusdc": "50000",
+  "budgetPerReviewUusdc": 3000000,
+  "excludeMiners": [
+    "1900999043"
+  ],
+  "_excludeMiners": "Miners never picked for a second opinion. 1900999043 uses our former slug, name and URL from another wallet and declares only one intent, so its answers cannot be attributed to us.",
+  "relatedMiners": [
+    "20260828"
+  ],
+  "_relatedMiners": "Our own Provider. It competes on score like any other miner; every answer it serves is labelled related party, and such use is never claimed as independent demand.",
+  "maxRunsPerHour": 0,
+  "relatedHosts": [
+    "https://preflight-ssl-verification.vercel.app"
+  ]
+}

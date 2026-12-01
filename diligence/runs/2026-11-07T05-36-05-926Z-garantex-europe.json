@@ -1,0 +1,1014 @@
+{
+  "id": "2026-11-07T05-36-05-926Z-garantex-europe",
+  "created_at": "2026-11-07T05:36:05.926Z",
+  "subject": {
+    "name": "Garantex Europe OU",
+    "jurisdiction": "EE",
+    "sample": true
+  },
+  "decision": "STOP",
+  "reasons": [
+    "\"Garantex Europe OU\" is a possible match on OFAC SDN list (score 1). A name match needs a person to confirm it."
+  ],
+  "findings": [
+    {
+      "check": "Registry record",
+      "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+      "attempts": 5,
+      "flag": "unverified",
+      "summary": "Registry record: no registered entity found under \"Garantex Europe OU\".",
+      "purchase": {
+        "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+        "request": {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "params": {
+            "company": "Garantex Europe OU",
+            "jurisdiction": "EE"
+          }
+        },
+        "direct_miner": "20260828",
+        "ok": true,
+        "status": 200,
+        "miner_id": "20260828",
+        "miner_name": "PREFLIGHT Infrastructure Signals",
+        "result": {
+          "active": null,
+          "checked_at": "2026-11-07T05:37:05.708Z",
+          "confidence": 0.75,
+          "entity_status": null,
+          "found": false,
+          "incorporated": null,
+          "jurisdiction": null,
+          "legal_name": null,
+          "reason": "No legal entity named \"Garantex Europe OU\" in Estonia holds an LEI in GLEIF's index.",
+          "registered_address": null,
+          "registration_id": null,
+          "registration_status": null,
+          "source": "GLEIF LEI index",
+          "verdict": "not_found"
+        },
+        "field_status": null,
+        "cost_usd": 0.01,
+        "signal_hash": "0x8a5497843c32b1aeb30ba8c8bd026388cf3d145e2342f4784141775413123353",
+        "receipt": {
+          "receipt_hash": "0x3a5340416abe0d905461a03c51ad7530ad7228cb649b534942a130c939d4fb20",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "5113",
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x88ff80e59e377b4ad0b9e72b1efbc982c46fe09677a4702a96e55784a4b0816c",
+          "timestamp": 1794029828
+        },
+        "duration_ms": 16007,
+        "error": null
+      },
+      "superseded": {
+        "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+        "request": {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "params": {
+            "company": "Garantex Europe OU",
+            "jurisdiction": "EE"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "302",
+        "miner_name": "ChainSight — Universal Intelligence & Data Oracle",
+        "result": {
+          "legal_name": null,
+          "registration_id": null,
+          "active": null,
+          "jurisdiction": "EE",
+          "registered_address": null,
+          "incorporated": null
+        },
+        "field_status": {
+          "legal_name": "missing",
+          "registration_id": "missing",
+          "active": "missing",
+          "jurisdiction": "ok",
+          "registered_address": "missing",
+          "incorporated": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xa0e9ffeaf8505b33b59d1af4845f1e745ade668bc2d88587ff2bb47209ba741f",
+        "receipt": {
+          "receipt_hash": "0x747dd660be2797d1f085b98fccc80e42378521ca315397b670fbeeac93f8b763",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4893",
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xe846216be3abb6e4191904766f585b21a00fa6a1f7486cbd0fed501ce8f9481e",
+          "timestamp": 1794029782
+        },
+        "duration_ms": 17078,
+        "error": null
+      },
+      "also_tried": [
+        {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "request": {
+            "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+            "params": {
+              "company": "Garantex Europe OU",
+              "jurisdiction": "EE"
+            }
+          },
+          "direct_miner": "9002",
+          "ok": true,
+          "status": 200,
+          "miner_id": "9002",
+          "miner_name": "TxLens",
+          "result": {
+            "legal_name": null,
+            "registration_id": null,
+            "active": false,
+            "jurisdiction": "EE",
+            "registered_address": null,
+            "incorporated": null
+          },
+          "field_status": {
+            "legal_name": "missing",
+            "registration_id": "missing",
+            "active": "ok",
+            "jurisdiction": "ok",
+            "registered_address": "missing",
+            "incorporated": "missing"
+          },
+          "cost_usd": 0.01,
+          "signal_hash": "0xb8adf6d8e9e728d63ab5fc9594dcfcde76affa582d99f9a5c6a6f76b8c6f1ede",
+          "receipt": {
+            "receipt_hash": "0x245e7b733039084525f2ae86b40aa160cd9c135d74d6de00058de4e1246e39a4",
+            "rail": "x402",
+            "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+            "miner": "5078",
+            "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 2032,
+            "settlement": "onchain",
+            "chain": "eip155:11155111",
+            "tx_hash": "0x4b2fd7950908a296af9df2c0a41edfd31d748d7cf9b445bb49bc7b3fdcd5cf1c",
+            "timestamp": 1794029801
+          },
+          "duration_ms": 16140,
+          "error": null
+        },
+        {
+          "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+          "request": {
+            "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+            "params": {
+              "company": "Garantex Europe OU",
+              "jurisdiction": "EE"
+            }
+          },
+          "direct_miner": "7393",
+          "ok": true,
+          "status": 200,
+          "miner_id": "7393",
+          "miner_name": "DataWire Corporate Registry Lookup",
+          "result": {
+            "legal_name": null,
+            "registration_id": null,
+            "active": null,
+            "jurisdiction": "EE",
+            "registered_address": null,
+            "incorporated": null
+          },
+          "field_status": {
+            "legal_name": "missing",
+            "registration_id": "missing",
+            "active": "missing",
+            "jurisdiction": "ok",
+            "registered_address": "missing",
+            "incorporated": "missing"
+          },
+          "cost_usd": 0.01,
+          "signal_hash": "0xb59a13e231a41a730cf214db2b0646f3d78ff790ac0948416e57cda5e8e2b7cc",
+          "receipt": {
+            "receipt_hash": "0xfd77f6b8b8c33587d34cfeb58b8ad2c33227fc5a758b0b3db65958335aa342e7",
+            "rail": "x402",
+            "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+            "miner": "4471",
+            "intent": "CORPORATE_REGISTRY_LOOKUP_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 2032,
+            "settlement": "onchain",
+            "chain": "eip155:11155111",
+            "tx_hash": "0x09c528e8a57cbb4ba0545fa8656578f6cab17ea94f00ca2485029f00aafa9b35",
+            "timestamp": 1794029812
+          },
+          "duration_ms": 10893,
+          "error": null
+        }
+      ]
+    },
+    {
+      "check": "Company sanctions screen",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "attempts": 2,
+      "flag": "block",
+      "summary": "\"Garantex Europe OU\" is a possible match on OFAC SDN list (score 1). A name match needs a person to confirm it.",
+      "purchase": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "request": {
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "params": {
+            "name": "Garantex Europe OU"
+          }
+        },
+        "direct_miner": "9002",
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "name": "Garantex Europe OU",
+          "matched": true,
+          "matches": [
+            "GARANTEX EUROPE OU"
+          ],
+          "lists": [
+            "OFAC SDN list"
+          ],
+          "match_score": 1
+        },
+        "field_status": {
+          "name": "ok",
+          "matched": "ok",
+          "matches": "ok",
+          "lists": "ok",
+          "match_score": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x68ed3e74090873aefac0d0b77ac807018d250c80d6b9bac6e34a62af47b717bf",
+        "receipt": {
+          "receipt_hash": "0x6fbc48cdd5f72ee7bba3b20e0c53450b69edce9f799ede0642978111380d7149",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "5078",
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xbd9c261c5d3fd1b4646577aa8ce1a53d74b306b6bf00f475b7219f54cab48413",
+          "timestamp": 1794029801
+        },
+        "duration_ms": 15440,
+        "error": null
+      },
+      "superseded": {
+        "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+        "request": {
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "params": {
+            "name": "Garantex Europe OU"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "710637",
+        "miner_name": "Sanctions Name Evidence",
+        "result": {
+          "name": null,
+          "matched": null,
+          "matches": null,
+          "lists": null,
+          "match_score": 1
+        },
+        "field_status": {
+          "name": "unavailable",
+          "matched": "unavailable",
+          "matches": "unavailable",
+          "lists": "unavailable",
+          "match_score": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x0670d56d168c4266687c7ce27b1eb8edfdde584c1d6227b964ca1a2684eac4a8",
+        "receipt": {
+          "receipt_hash": "0x5aa46248ee3b46f98f745115ddd996dce2d8e515e45325dbec1e0ab51c78980d",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4860",
+          "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xfc22a7b85f39d36fd1e65b955336631b258ea0ae309f0173316de1b29055648a",
+          "timestamp": 1794029784
+        },
+        "duration_ms": 18679,
+        "error": null
+      }
+    },
+    {
+      "check": "Regulatory filings",
+      "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+      "flag": "ok",
+      "summary": "Regulatory filings: 9 mentioning \"Garantex Europe\" in the last 12 months. A count of mentions isn't a finding against anyone.",
+      "purchase": {
+        "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+        "request": {
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "params": {
+            "entity": "Garantex Europe",
+            "period": "the last 12 months"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "84002",
+        "miner_name": "Federal Register Search",
+        "result": {
+          "entity": "Garantex Europe",
+          "filing_count": 9,
+          "filings": null,
+          "urls": null
+        },
+        "field_status": {
+          "entity": "ok",
+          "filing_count": "ok",
+          "filings": "unavailable",
+          "urls": "unavailable"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x9635e0adbde5bd1ae1b7cf1edc87f530273a9bf00ff5d45003640cdd49608e86",
+        "receipt": {
+          "receipt_hash": "0x2ee85f06e5dccb7e7155481ad7c6fe652d64ab67ed8d9b0578283a1fcbc48609",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "3741",
+          "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x7807b90c258fc70695ca11acc1b1eba2593140e596a5873af4908f692f16fe7c",
+          "timestamp": 1794029784
+        },
+        "duration_ms": 18951,
+        "error": null
+      }
+    },
+    {
+      "check": "Adverse media",
+      "intent": "WEB_SEARCH_GENERAL",
+      "attempts": 8,
+      "flag": "flag",
+      "summary": "Adverse media: a search answer links \"Garantex Europe\" to a risk term, so a person should read it: \"Garantex and Grinex: Anatomy of Russian Cryptocurrency Laundromats and the Limits of Sanctions Enforcement\".",
+      "purchase": {
+        "intent": "WEB_SEARCH_GENERAL",
+        "request": {
+          "intent": "WEB_SEARCH_GENERAL",
+          "params": {
+            "query": "Garantex Europe lawsuit fraud investigation sanctions"
+          }
+        },
+        "direct_miner": "49007",
+        "ok": true,
+        "status": 200,
+        "miner_id": "49007",
+        "miner_name": "Crossref Works Web Search",
+        "result": {
+          "answer": "Garantex and Grinex: Anatomy of Russian Cryptocurrency Laundromats and the Limits of Sanctions Enforcement",
+          "sources": null,
+          "brief": "Garantex and Grinex: Anatomy of Russian Cryptocurrency Laundromats and the Limits of Sanctions Enforcement"
+        },
+        "field_status": {
+          "answer": "ok",
+          "sources": "unavailable",
+          "brief": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xd95d62846b9514f99f8a8978e53f9cf2974e8c926e5715b8bd4d558f26836e04",
+        "receipt": {
+          "receipt_hash": "0x7ab7c3ec9872a6c9565eec3ee469f1e05dfd7bea25db955575f545f2119f505b",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4287",
+          "intent": "WEB_SEARCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x2379625449204012754fcd6777f4caae4973c3e211ca5e378aa659b3445ccefb",
+          "timestamp": 1794029858
+        },
+        "duration_ms": 28997,
+        "error": null
+      },
+      "superseded": {
+        "intent": "WEB_SEARCH_GENERAL",
+        "request": {
+          "intent": "WEB_SEARCH_GENERAL",
+          "params": {
+            "query": "Garantex Europe lawsuit fraud investigation sanctions"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "78221",
+        "miner_name": "Revision-linked Wikipedia Source Search",
+        "result": {
+          "answer": "[1] Tether (cryptocurrency)\nTether is a stablecoin—a digital currency whose value aims to  maintain a stable value relative to the United States dollar—launched by Tether Limited in 2014. It is represented by its currency codes USD₮ and USDT.",
+          "sources": [
+            "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)"
+          ],
+          "brief": "The top Wikipedia source is Tether (cryptocurrency)."
+        },
+        "field_status": {
+          "answer": "ok",
+          "sources": "ok",
+          "brief": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x743e431ea0dd72559e8ed12f4c737aeb610a177a1dfab7363d25f6d938ad7b2a",
+        "receipt": {
+          "receipt_hash": "0xb56037e407ede87ee52fb58daa7e595f0534b5cd8c820d66d7c6687cd25726ab",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4874",
+          "intent": "WEB_SEARCH_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2032,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x8a75ab1425474cec2a18b6d950ee8dad4d462af807e2f70ce5ee2d36b6ed49c4",
+          "timestamp": 1794029784
+        },
+        "duration_ms": 18568,
+        "error": null
+      },
+      "also_tried": [
+        {
+          "intent": "WEB_SEARCH_GENERAL",
+          "request": {
+            "intent": "WEB_SEARCH_GENERAL",
+            "params": {
+              "query": "Garantex Europe lawsuit fraud investigation sanctions"
+            }
+          },
+          "direct_miner": "303",
+          "ok": true,
+          "status": 200,
+          "miner_id": "303",
+          "miner_name": "ChainSight Search Node — Live Web & News Intelligence",
+          "result": {
+            "answer": null,
+            "sources": [
+              "https://en.wikipedia.org/wiki/Tether_(cryptocurrency)",
+              "https://www.occrp.org/en/news/from-moscow-to-dubai-garantexs-crypto-network-survives-sanctions",
+              "https://dallasexpress.com/crime/u-s-freezes-garantex-assets-sanctions-grinex-for-facilitating-100m-in-illicit-crypto/",
+              "https://coincentral.com/us-treasury-sanctions-russian-crypto-exchange-garantex-and-ruble-stablecoin",
+              "https://www.icij.org/inside-icij/2025/03/e-u-sanctions-russian-crypto-exchange-garantex",
+              "https://www.caixinglobal.com/2026-05-27/uk-sanctions-crypto-exchange-htx-over-alleged-links-to-russian-financial-networks-102448285.html"
+            ],
+            "brief": null
+          },
+          "field_status": {
+            "answer": "missing",
+            "sources": "ok",
+            "brief": "rejected"
+          },
+          "cost_usd": 0.01,
+          "signal_hash": "0x8412b229764c8c22d892dead2e9bbaf8e891ef246d41a83fe80342ce1ec6634d",
+          "receipt": {
+            "receipt_hash": "0x03a004faee5cb9ed95c7f3a06cb53c50acfba26dc5479b17703d71e646b47783",
+            "rail": "x402",
+            "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+            "miner": "4970",
+            "intent": "WEB_SEARCH_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 2032,
+            "settlement": "onchain",
+            "chain": "eip155:11155111",
+            "tx_hash": "0xa4d74801448012bf0386d46542210fbbe4212efbb79920b37f9ed0cab187e4a7",
+            "timestamp": 1794029810
+          },
+          "duration_ms": 23749,
+          "error": null
+        },
+        {
+          "intent": "WEB_SEARCH_GENERAL",
+          "request": {
+            "intent": "WEB_SEARCH_GENERAL",
+            "params": {
+              "query": "Garantex Europe lawsuit fraud investigation sanctions"
+            }
+          },
+          "direct_miner": "49006",
+          "ok": true,
+          "status": 200,
+          "miner_id": "49006",
+          "miner_name": "Lobsters Hottest Search",
+          "result": [
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/0ouxwf/libghostty_1_0",
+              "created_at": "2026-11-06T17:48:03.089-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 2,
+              "score": 49,
+              "short_id": "0ouxwf",
+              "short_id_url": "https://lobste.rs/s/0ouxwf",
+              "submitter_user": "dgv",
+              "tags": [
+                "c",
+                "release",
+                "zig"
+              ],
+              "title": "Libghostty 1.0",
+              "url": "https://mitchellh.com/writing/libghostty-1-0",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 9,
+              "comments_url": "https://lobste.rs/s/hvxjbb/making_musl_proprietary_nvidia_drivers",
+              "created_at": "2026-11-06T07:23:14.985-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 53,
+              "short_id": "hvxjbb",
+              "short_id_url": "https://lobste.rs/s/hvxjbb",
+              "submitter_user": "q66",
+              "tags": [
+                "linux"
+              ],
+              "title": "Making musl and proprietary NVIDIA drivers work together",
+              "url": "https://chimera-linux.org/news/2026/11/musl-nvidia.html",
+              "user_is_author": true
+            },
+            {
+              "comment_count": 22,
+              "comments_url": "https://lobste.rs/s/i96uyr/mustcreate_pattern_for_go_tests",
+              "created_at": "2026-11-06T09:37:00.157-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 1,
+              "score": 17,
+              "short_id": "i96uyr",
+              "short_id_url": "https://lobste.rs/s/i96uyr",
+              "submitter_user": "mtlynch",
+              "tags": [
+                "go",
+                "testing"
+              ],
+              "title": "The MustCreate Pattern for Go Tests",
+              "url": "https://mtlynch.io/notes/go-must-create-pattern/",
+              "user_is_author": true
+            },
+            {
+              "comment_count": 2,
+              "comments_url": "https://lobste.rs/s/osqswf/port_does_not_exist",
+              "created_at": "2026-11-06T17:03:12.299-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 2,
+              "score": 23,
+              "short_id": "osqswf",
+              "short_id_url": "https://lobste.rs/s/osqswf",
+              "submitter_user": "drmorr",
+              "tags": [
+                "networking"
+              ],
+              "title": "The Port That Does Not Exist",
+              "url": "https://acid.vegas/blog/the-port-that-does-not-exist/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 4,
+              "comments_url": "https://lobste.rs/s/y3hvme/inside_github_s_new_git_storage",
+              "created_at": "2026-11-06T11:50:09.323-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 1,
+              "score": 17,
+              "short_id": "y3hvme",
+              "short_id_url": "https://lobste.rs/s/y3hvme",
+              "submitter_user": "ndr",
+              "tags": [
+                "distributed",
+                "vcs"
+              ],
+              "title": "Inside GitHub's new Git storage architecture",
+              "url": "https://github.blog/engineering/architecture-optimization/inside-githubs-new-git-storage-architecture/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/xhrab6/hacking_meta_ray_ban_smartglasses",
+              "created_at": "2026-11-06T14:50:24.488-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 15,
+              "short_id": "xhrab6",
+              "short_id_url": "https://lobste.rs/s/xhrab6",
+              "submitter_user": "ni5arga",
+              "tags": [
+                "security"
+              ],
+              "title": "Hacking the meta ray-ban smartglasses",
+              "url": "https://p0pcycle.com/2026/11/06/hacking-the-meta-ray-ban-smartglasses/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 3,
+              "comments_url": "https://lobste.rs/s/0agusd/upgrading_netbsd_from_11_0_11_1",
+              "created_at": "2026-11-06T09:22:55.631-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 18,
+              "short_id": "0agusd",
+              "short_id_url": "https://lobste.rs/s/0agusd",
+              "submitter_user": "jaypatelani",
+              "tags": [
+                "netbsd"
+              ],
+              "title": "Upgrading NetBSD from 11.0 to 11.1",
+              "url": "https://www.dwarmstrong.org/netbsd-upgrade/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 43,
+              "comments_url": "https://lobste.rs/s/jmdchp/what_are_you_doing_this_weekend",
+              "created_at": "2026-11-06T03:15:23.253-06:00",
+              "description": "<p>Feel free to tell what you plan on doing this weekend and even ask for help or feedback.</p>\n<p>Please keep in mind it’s more than OK to do nothing at all too!</p>\n",
+              "description_plain": "Feel free to tell what you plan on doing this weekend and even ask for help or feedback.\r\n\r\nPlease keep in mind it’s more than OK to do nothing at all too!",
+              "flags": 0,
+              "score": 24,
+              "short_id": "jmdchp",
+              "short_id_url": "https://lobste.rs/s/jmdchp",
+              "submitter_user": "caius",
+              "tags": [
+                "ask",
+                "programming"
+              ],
+              "title": "What are you doing this weekend?",
+              "url": "",
+              "user_is_author": true
+            },
+            {
+              "comment_count": 41,
+              "comments_url": "https://lobste.rs/s/oq5pem/sshhole",
+              "created_at": "2026-11-05T06:24:42.504-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 16,
+              "score": 172,
+              "short_id": "oq5pem",
+              "short_id_url": "https://lobste.rs/s/oq5pem",
+              "submitter_user": "serce",
+              "tags": [
+                "linux",
+                "security"
+              ],
+              "title": "sshhole",
+              "url": "https://sshhole.com/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 9,
+              "comments_url": "https://lobste.rs/s/yoywed/software_line_specialist",
+              "created_at": "2026-11-05T10:32:29.997-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 6,
+              "score": 111,
+              "short_id": "yoywed",
+              "short_id_url": "https://lobste.rs/s/yoywed",
+              "submitter_user": "lovro-bikic",
+              "tags": [
+                "satire"
+              ],
+              "title": "Software Line Specialist",
+              "url": "https://lovro-bikic.github.io/software-line-specialist/",
+              "user_is_author": true
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/4lgvnf/nondeterminism_futhark",
+              "created_at": "2026-11-06T13:16:01.378-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 10,
+              "short_id": "4lgvnf",
+              "short_id_url": "https://lobste.rs/s/4lgvnf",
+              "submitter_user": "veqq",
+              "tags": [
+                "apl",
+                "plt"
+              ],
+              "title": "Nondeterminism in Futhark",
+              "url": "https://futhark-lang.org/blog/2026-11-04-nondeterminism.html",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/lssm6h/how_hard_could_implementing_dtls_1_3",
+              "created_at": "2026-11-06T18:54:14.490-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 5,
+              "short_id": "lssm6h",
+              "short_id_url": "https://lobste.rs/s/lssm6h",
+              "submitter_user": "Sean-Der",
+              "tags": [
+                "security"
+              ],
+              "title": "How hard could implementing DTLS 1.3 possibly be?",
+              "url": "https://joturk.net/posts/dtls",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/lzuqfr/from_linux_wikipedia_how_volunteers",
+              "created_at": "2026-11-06T11:48:51.545-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 11,
+              "short_id": "lzuqfr",
+              "short_id_url": "https://lobste.rs/s/lzuqfr",
+              "submitter_user": "ndr",
+              "tags": [
+                "linux"
+              ],
+              "title": "From Linux to Wikipedia: How Volunteers Build the Internet",
+              "url": "https://thereader.mitpress.mit.edu/from-linux-to-wikipedia-how-volunteers-build-the-internet/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 2,
+              "comments_url": "https://lobste.rs/s/dxno99/clojure_distilled",
+              "created_at": "2026-11-05T22:20:58.464-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 45,
+              "short_id": "dxno99",
+              "short_id_url": "https://lobste.rs/s/dxno99",
+              "submitter_user": "veqq",
+              "tags": [
+                "lisp"
+              ],
+              "title": "Clojure Distilled",
+              "url": "https://yogthos.net/ClojureDistilled.html",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/5cwnpu/pushing_limits_with_getaddrinfo",
+              "created_at": "2026-11-06T08:47:48.625-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 2,
+              "score": 15,
+              "short_id": "5cwnpu",
+              "short_id_url": "https://lobste.rs/s/5cwnpu",
+              "submitter_user": "freddyb",
+              "tags": [
+                "networking",
+                "security"
+              ],
+              "title": "Pushing the Limits with getaddrinfo",
+              "url": "https://acid.vegas/blog/pushing-the-limits-with-getaddrinfo/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/gzdimd/how_we_continuously_validate_formal",
+              "created_at": "2026-11-06T12:00:07.309-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 9,
+              "short_id": "gzdimd",
+              "short_id_url": "https://lobste.rs/s/gzdimd",
+              "submitter_user": "amw-zero",
+              "tags": [
+                "formalmethods",
+                "testing"
+              ],
+              "title": "How we continuously validate formal specifications in production",
+              "url": "https://www.datadoghq.com/blog/engineering/continuous-formal-spec-validation/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/id3f9d/firststeps_bare_metal_programming_using",
+              "created_at": "2026-11-06T12:51:53.819-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 7,
+              "short_id": "id3f9d",
+              "short_id_url": "https://lobste.rs/s/id3f9d",
+              "submitter_user": "tffr",
+              "tags": [
+                "osdev"
+              ],
+              "title": "Firststeps in bare-metal programming using UEFI",
+              "url": "https://kevinboone.me/efitest_index.html",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/ydzlvp/exploring_janet_httpf_web_framework",
+              "created_at": "2026-11-06T22:28:11.062-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 2,
+              "short_id": "ydzlvp",
+              "short_id_url": "https://lobste.rs/s/ydzlvp",
+              "submitter_user": "veqq",
+              "tags": [
+                "lisp",
+                "web"
+              ],
+              "title": "Exploring Janet and the httpf web framework",
+              "url": "https://nick.gs/blog/2026-11/exploring-janet-and-the-httpf-web-framework/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/miazwz/uploadyourram_org",
+              "created_at": "2026-11-06T18:00:06.210-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 1,
+              "score": 7,
+              "short_id": "miazwz",
+              "short_id_url": "https://lobste.rs/s/miazwz",
+              "submitter_user": "icefox",
+              "tags": [
+                "satire"
+              ],
+              "title": "UploadYourRam.org",
+              "url": "https://uploadyourram.org/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 2,
+              "comments_url": "https://lobste.rs/s/q0ld7f/x_87_dos_256_bytes",
+              "created_at": "2026-11-05T18:16:07.380-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 44,
+              "short_id": "q0ld7f",
+              "short_id_url": "https://lobste.rs/s/q0ld7f",
+              "submitter_user": "dzwdz",
+              "tags": [
+                "art",
+                "assembly",
+                "concatenative"
+              ],
+              "title": "X-87 - DOS 256 bytes",
+              "url": "https://www.onirom.fr/wiki/codegolf/x-87/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/8qalfk/bug_finding_considered_harmful",
+              "created_at": "2026-11-06T11:39:08.968-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 1,
+              "score": 5,
+              "short_id": "8qalfk",
+              "short_id_url": "https://lobste.rs/s/8qalfk",
+              "submitter_user": "eatonphil",
+              "tags": [
+                "testing"
+              ],
+              "title": "Bug Finding Considered Harmful?",
+              "url": "https://alperenkeles.com/posts/bug-finding-considered-harmful/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 12,
+              "comments_url": "https://lobste.rs/s/u26wki/september_servo_progress_rounded",
+              "created_at": "2026-11-05T07:47:56.831-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 78,
+              "short_id": "u26wki",
+              "short_id_url": "https://lobste.rs/s/u26wki",
+              "submitter_user": "FedericoSchonborn",
+              "tags": [
+                "browsers",
+                "release"
+              ],
+              "title": "September in Servo: progress, rounded rectangles, and more",
+              "url": "https://servo.org/blog/2026/11/05/september-in-servo/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 0,
+              "comments_url": "https://lobste.rs/s/5mnquy/maintainer_s_advice_on_contributing_open",
+              "created_at": "2026-11-06T21:43:48.716-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 3,
+              "short_id": "5mnquy",
+              "short_id_url": "https://lobste.rs/s/5mnquy",
+              "submitter_user": "hp77",
+              "tags": [
+                "culture",
+                "practices"
+              ],
+              "title": "A Maintainer's Advice on Contributing to Open Source in 2026",
+              "url": "https://wasp.sh/blog/2026/08/13/advice-for-contributing-in-2026",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 1,
+              "comments_url": "https://lobste.rs/s/x2hcss/sourcehut_disabled_registration_bypass",
+              "created_at": "2026-11-05T12:34:41.907-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 0,
+              "score": 61,
+              "short_id": "x2hcss",
+              "short_id_url": "https://lobste.rs/s/x2hcss",
+              "submitter_user": "mhm",
+              "tags": [
+                "security"
+              ],
+              "title": "SourceHut disabled registration bypass | CVE-2026-121728",
+              "url": "https://blog.arusekk.pl/posts/srht-disabled-registration-bypass/",
+              "user_is_author": false
+            },
+            {
+              "comment_count": 2,
+              "comments_url": "https://lobste.rs/s/vwkurz/i_go_olympics_4kb_coding",
+              "created_at": "2026-11-05T17:33:07.558-06:00",
+              "description": "",
+              "description_plain": "",
+              "flags": 1,
+              "score": 30,
+              "short_id": "vwkurz",
+              "short_id_url": "https://lobste.rs/s/vwkurz",
+              "submitter_user": "bedrovelsen",
+              "tags": [
+                "assembly",
+                "hardware",
+                "practices",
+                "video"
+              ],
+              "title": "I Go to Olympics of 4KB Coding",
+              "url": "https://inv.nadeko.net/watch?v=PeZNLvD4mds",
+              "user_is_author": false
+            }
+          ],
+          "field_status": null,
+          "cost_usd": 0.01,
+          "signal_hash": "0x178f7ee815e1219ff5b26a8a18717b47a3ff3d0da9eb20318172d90158bf804d",
+          "receipt": {
+            "receipt_hash": "0x478090db8f6a49058dbbf59899d4205dd1b2a6b612430c0433d74cdcddb57035",
+            "rail": "x402",
+            "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+            "miner": "4293",
+            "intent": "WEB_SEARCH_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 2032,
+            "settlement": "onchain",
+            "chain": "eip155:11155111",
+            "tx_hash": "0x0a60bb9ed75ac930d6607d9189e019e00adc0526041713252c12a44c84d3b115",
+            "timestamp": 1794029828
+          },
+          "duration_ms": 17783,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "paid_requests": 11,
+  "total_cost_usd": 0.11,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0xfd33d85cd33fab50eef182e14bef4034bf9126d7377e2eec5ebb3b80bb904b22",
+  "signature": "0x3ae7e4967d51d7d769fc908b569acd27a39ce11735e3ef0feeda087a585bc1854396cef76d0b579d502c20b7fe4cbad981ffb65307ffe8543f9ccea68180704a1c"
+}

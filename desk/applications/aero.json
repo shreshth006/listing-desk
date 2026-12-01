@@ -1,0 +1,11 @@
+{
+  "project": "Aerodrome",
+  "symbol": "AERO",
+  "chain": "base",
+  "contract": "0x940181a94A35A4569E4529A3CDfB74e38FD98631",
+  "issuer": "Aerodrome Finance",
+  "treasury": [],
+  "pool": "AERO/USDC Aerodrome volatile",
+  "social": "@aerodromefi",
+  "website": "https://aerodrome.finance"
+}

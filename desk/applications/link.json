@@ -1,0 +1,11 @@
+{
+  "project": "Chainlink",
+  "symbol": "LINK",
+  "chain": "ethereum",
+  "contract": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+  "issuer": "Chainlink Labs",
+  "treasury": [],
+  "pool": "LINK/USD",
+  "social": "@chainlink",
+  "website": "https://chain.link"
+}

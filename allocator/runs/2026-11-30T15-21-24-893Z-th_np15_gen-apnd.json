@@ -1,0 +1,179 @@
+{
+  "id": "2026-11-30T15-21-24-893Z-th_np15_gen-apnd",
+  "created_at": "2026-11-30T15:21:24.893Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "LEASE",
+  "reasons": [
+    "Leasing nets $42.30/MWh against $-2.00/MWh for hashing at $42.70/MWh power."
+  ],
+  "inputs": {
+    "block_height": 978198,
+    "interval_start": "2026-11-30T15:00:00Z",
+    "hashprice_sats_per_ph_day": 43328.095358,
+    "btc_usd": 58969.865,
+    "lmp_usd_per_mwh": 42.7
+  },
+  "economics": {
+    "revenue_usd_per_mwh": 50.7,
+    "margin_hash_usd_per_mwh": -2,
+    "margin_lease_usd_per_mwh": 42.3,
+    "breakeven_power_usd_per_mwh": 40.7,
+    "best_usd_per_hour": 2115
+  },
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "flag": "ok",
+      "summary": "43,328.095 sats per PH/s per day at block 978198.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 978198
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "1900999000",
+        "miner_name": "ReferenceForge",
+        "result": {
+          "hashprice_sats_per_ph_day": 43328.095358,
+          "block_height": 978198,
+          "hashrate_eh_s": 1038.587079,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xc0365c651ea8b0e1b4ede00620c4c42f15380994911100cb727137bfbe60802a",
+        "receipt": {
+          "receipt_hash": "0x8f7923379063fc2dd8a666339c4d9f2e277289c06be206305f91ea901b103ef1",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6170",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 87,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1796052105
+        },
+        "duration_ms": 16975,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $58,969.865.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "20260828",
+        "miner_name": "PREFLIGHT Infrastructure Signals",
+        "result": {
+          "price_usd": 58969.865
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xda21842aaa3cb89bf68cb099db772a2b2e96eb7f628e1efc64b2a9a0f3f654a8",
+        "receipt": {
+          "receipt_hash": "0xd3e745c78768f7ab4c54e291317f652b696d3960af7d82b53548111ba53a6cf1",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6255",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 87,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1796052094
+        },
+        "duration_ms": 5595,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "flag": "ok",
+      "summary": "$42.7/MWh at TH_NP15_GEN-APND for the hour starting 2026-11-30T15:00:00Z.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-30T15:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "302",
+        "miner_name": "ChainSight — Universal Intelligence & Data Oracle",
+        "result": {
+          "lmp_usd_per_mwh": 42.7,
+          "node_or_zone": "TH_NP15_GEN-APND",
+          "market": null,
+          "interval_start": null,
+          "currency": null
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "missing",
+          "interval_start": "rejected",
+          "currency": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xb01270a9f33ba14118a822e87357d3d12edf13ee8bd3e5370a7d85995e08ab8c",
+        "receipt": {
+          "receipt_hash": "0xc4fa44f07d134d98dd6ff8fd0ddb7df9f54b3e97ae4d6927aec54c507f36c04e",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6204",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 87,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1796052104
+        },
+        "duration_ms": 15436,
+        "error": null
+      }
+    }
+  ],
+  "paid_requests": 3,
+  "total_cost_usd": 0.03,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x758be661dd2ada41006b21c99c2b1c5564ed1e8a27fb34e73387623af9387128",
+  "signature": "0xaca13eb7642d0143c5282a2d02f95ee6206341b66523bf874561c085f2970dfe7ceab5366b33f463d62b1f19ce262278977142c75db41dffffe284f25965a4b41c"
+}

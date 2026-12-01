@@ -1,0 +1,182 @@
+{
+  "id": "2026-11-11T15-22-35-105Z-th_np15_gen-apnd",
+  "created_at": "2026-11-11T15:22:35.105Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "LEASE",
+  "reasons": [
+    "Leasing nets $42.85/MWh against $10.15/MWh for hashing at $42.15/MWh power."
+  ],
+  "inputs": {
+    "block_height": 975443,
+    "interval_start": "2026-11-11T15:00:00Z",
+    "hashprice_sats_per_ph_day": 42732,
+    "btc_usd": 73471.4,
+    "lmp_usd_per_mwh": 42.14818
+  },
+  "economics": {
+    "revenue_usd_per_mwh": 62.29,
+    "margin_hash_usd_per_mwh": 10.15,
+    "margin_lease_usd_per_mwh": 42.85,
+    "breakeven_power_usd_per_mwh": 52.29,
+    "best_usd_per_hour": 2142.59
+  },
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "flag": "ok",
+      "summary": "42,732 sats per PH/s per day at block 975443.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 975443
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "hashprice_sats_per_ph_day": 42732,
+          "block_height": 975443,
+          "hashrate_eh_s": 1062,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x8d1169f18c08f2cb851a7741bd295c7868eb30436d6ee984a7e2a4c387bceb0e",
+        "receipt": {
+          "receipt_hash": "0xb0a7dea5fc7ed0660de582b454da85153565a1a0261778a4dc078508b0c6101f",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "5166",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2066,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x99fda3772e2f8a7abe6559b90020c7291b7c064bd9ff99bb9915ab77e75ea4dc",
+          "timestamp": 1794410605
+        },
+        "duration_ms": 50428,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $73,471.4.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "32003",
+        "miner_name": "Kraken Spot Price",
+        "result": {
+          "price_usd": 73471.4
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xde04d64ca318a3a06a3ff7c00e3913e42565e44af3e7e7a80d6a3a5b99274807",
+        "receipt": {
+          "receipt_hash": "0x3b8286caac593d77e7cf3eecbc1862c3d01bce93c17bc44b960f0c2bd2c4f043",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "2865",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 2066,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xbc5d29441840f3133e1040ec0b0b8ec8bd50a0be649dbabedcd0e01cc0e87d8a",
+          "timestamp": 1794410582
+        },
+        "duration_ms": 27927,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "flag": "ok",
+      "summary": "$42.14818/MWh at TH_NP15_GEN-APND for the hour starting 2026-11-11T15:00:00Z.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-11T15:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "20260828",
+        "miner_name": "PREFLIGHT Infrastructure Signals",
+        "result": {
+          "lmp_usd_per_mwh": 42.14818,
+          "node_or_zone": "TH_NP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-11T15:00:00.000Z",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x91fb063476670cd83a7da3f9d7cb6ca9b5e5d6c897116b8afeb74cf566296319",
+        "receipt": {
+          "receipt_hash": "0x8995cc1fba972db8eafa30569006f3818c3cd480686a4624c7201f038bfcf61c",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "5176",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2066,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xbbbef05e89288882b9064046d3d4ee51907ec8f1b20132c5e23d91750d6d87ac",
+          "timestamp": 1794410574
+        },
+        "duration_ms": 19347,
+        "error": null
+      }
+    }
+  ],
+  "paid_requests": 3,
+  "total_cost_usd": 0.03,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0xbf41bdb2a39cb189aa8690d00e62a2016864d54fc8d21ab7f6f32e84d6601ae2",
+  "signature": "0x458aed59a7d03ee2ce481b9a493d382cc6b121b5768ea6c5cfce90536c6149f034759803c28882fcca5b23c3a9d10bb7812617e6d3acc7068eae14c5067b7dea1c"
+}

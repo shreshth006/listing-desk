@@ -1,0 +1,259 @@
+{
+  "id": "2026-11-10T03-59-33-965Z-th_sp15_gen-apnd",
+  "created_at": "2026-11-10T03:59:33.965Z",
+  "site": {
+    "name": "Sample site, SP15 25 MW",
+    "node": "TH_SP15_GEN-APND",
+    "megawatts": 25,
+    "efficiency_j_per_th": 17,
+    "opex_usd_per_mwh": 8,
+    "sample": true
+  },
+  "call": "HASH",
+  "reasons": [
+    "Hashing nets $11.93/MWh: $77.56 of revenue against $57.63 of power and $8.00 of other cost."
+  ],
+  "inputs": {
+    "block_height": 975247,
+    "interval_start": "2026-11-10T03:00:00Z",
+    "hashprice_sats_per_ph_day": 42500.277134,
+    "btc_usd": 74452.505,
+    "lmp_usd_per_mwh": 57.6298
+  },
+  "economics": {
+    "revenue_usd_per_mwh": 77.56,
+    "margin_hash_usd_per_mwh": 11.93,
+    "margin_lease_usd_per_mwh": null,
+    "breakeven_power_usd_per_mwh": 69.56,
+    "best_usd_per_hour": 298.13
+  },
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "attempts": 2,
+      "flag": "ok",
+      "summary": "42,500.277 sats per PH/s per day at block 975247.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 975247
+          }
+        },
+        "direct_miner": "1900999013",
+        "ok": true,
+        "status": 200,
+        "miner_id": "1900999013",
+        "miner_name": "MetricWire Mining Hashprice Verify",
+        "result": {
+          "hashprice_sats_per_ph_day": 42500.277134,
+          "block_height": 975247,
+          "hashrate_eh_s": 1062.034896,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x028a4c5e5a14b55001f894e07491ef9916f204d83a0682d72d8fecde0415167b",
+        "receipt": {
+          "receipt_hash": "0x7071c89b5c95fce3c3a48e100176ff13a9bf9acaa58150aaad65ee70e3dd6d98",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4992",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2055,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x987624c427a5f25be7da382efae6baa6635e19aff4bb9015313f17e5377e1b73",
+          "timestamp": 1794283222
+        },
+        "duration_ms": 16093,
+        "error": null
+      },
+      "superseded": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 975247
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "67010",
+        "miner_name": "Mempool Pools 1m",
+        "result": {
+          "blockCount": 975254,
+          "lastEstimatedHashrate": 930835332279360000000,
+          "lastEstimatedHashrate1w": 963777117614096500000,
+          "lastEstimatedHashrate3d": 901260624319221000000,
+          "pools": [
+            {
+              "avgFeeDelta": "-0.07464494",
+              "avgMatchRate": 98.84,
+              "blockCount": 220524,
+              "emptyBlocks": 84030,
+              "link": "https://learnmeabitcoin.com/technical/coinbase-transaction",
+              "name": "Unknown",
+              "poolId": 1,
+              "poolUniqueId": 0,
+              "rank": 1,
+              "slug": "unknown"
+            },
+            {
+              "avgFeeDelta": "-0.03452240",
+              "avgMatchRate": 99,
+              "blockCount": 111968,
+              "emptyBlocks": 1939,
+              "link": "https://www.antpool.com",
+              "name": "AntPool",
+              "poolId": 45,
+              "poolUniqueId": 44,
+              "rank": 2,
+              "slug": "antpool"
+            },
+            {
+              "avgFeeDelta": "-0.05214062",
+              "avgMatchRate": 99.14,
+              "blockCount": 100691,
+              "emptyBlocks": 1166,
+              "link": "https://www.f2pool.com",
+              "name": "F2Pool",
+              "poolId": 37,
+              "poolUniqueId": 36,
+              "rank": 3,
+              "slug": "f2pool"
+            }
+          ],
+          "trimmed_from_bytes": 29940
+        },
+        "field_status": null,
+        "cost_usd": 0.01,
+        "signal_hash": "0xd9cc91aa39d4ebfa492c9b7d5dcaec6bab3803428b1d834d216e3c1f428ae9a5",
+        "receipt": {
+          "receipt_hash": "0x87df16101e5223e0c1917a5be512af2e2d539effb9e62f05974b5a298c77b47b",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "3605",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2055,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xacdcbe9245cc9897d2a65d43839f28ea350edb6b71ed50ef71cc19ba223c908d",
+          "timestamp": 1794283204
+        },
+        "duration_ms": 31090,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $74,452.505.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "190069",
+        "miner_name": "Cp Coinbase",
+        "result": {
+          "price_usd": 74452.505
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x22c552fc7faa501cf5ebf9675bef33b0b80134b47be592e73fc3899ff7f01f51",
+        "receipt": {
+          "receipt_hash": "0x37eec7963a17a0dfdb6f02bfb14348da9803c0c9a59fad2532dcf766243ed665",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "4664",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 2055,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0xcf19a0a796291aee0380d828120b51d3fa0248758018bdf736ae8401668b3479",
+          "timestamp": 1794283182
+        },
+        "duration_ms": 8341,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "flag": "ok",
+      "summary": "$57.6298/MWh at TH_SP15_GEN-APND for the hour starting 2026-11-10T03:00:00Z.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "interval_start": "2026-11-10T03:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "20260828",
+        "miner_name": "PREFLIGHT Infrastructure Signals",
+        "result": {
+          "lmp_usd_per_mwh": 57.6298,
+          "node_or_zone": "TH_SP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-10T03:00:00.000Z",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x92d11b32c29a6e1a22ed522daa7ec2abc0776dce1b50dc1e6d694b6f13dfe689",
+        "receipt": {
+          "receipt_hash": "0x382eec4769389f7d9a86a3d05bdec48c4d9479be5bded12269fc71437b7cd16e",
+          "rail": "x402",
+          "payer": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+          "miner": "5144",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 2055,
+          "settlement": "onchain",
+          "chain": "eip155:11155111",
+          "tx_hash": "0x12d18294fa8e1dc0f68256bbe3c8475ae61cfdd623dacc99ecc41ee6751bda1a",
+          "timestamp": 1794283205
+        },
+        "duration_ms": 31568,
+        "error": null
+      }
+    }
+  ],
+  "paid_requests": 4,
+  "total_cost_usd": 0.04,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x26354dac4401375c5204207f79dfd27bffc5758abacebfcc17db14c2dde37ee5",
+  "signature": "0xe25a7ce93664ddfcc3f0b7581be796f5e6510c6c09437b77681af4cd1865af3c17f12e7210e6e0721bb3606bdce0a82ae2781060c6443798bd8539ebeff934501b"
+}

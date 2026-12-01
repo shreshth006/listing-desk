@@ -1,0 +1,11 @@
+{
+  "project": "Morpho",
+  "symbol": "MORPHO",
+  "chain": "ethereum",
+  "contract": "0x58D97B57BB95320F9a05dC918Aef65434969c2B2",
+  "issuer": "Morpho Association",
+  "treasury": [],
+  "pool": "MORPHO/WETH 1% Uniswap V3",
+  "social": "@MorphoLabs",
+  "website": "https://morpho.org"
+}

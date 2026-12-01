@@ -1,0 +1,11 @@
+{
+  "project": "Pendle",
+  "symbol": "PENDLE",
+  "chain": "ethereum",
+  "contract": "0x808507121B80c02388fAd14726482e061B8da827",
+  "issuer": "Pendle Finance",
+  "treasury": [],
+  "pool": "PENDLE/USDC",
+  "social": "@pendle_fi",
+  "website": "https://www.pendle.finance"
+}

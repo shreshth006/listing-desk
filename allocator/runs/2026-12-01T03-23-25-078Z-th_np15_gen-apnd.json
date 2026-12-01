@@ -1,0 +1,330 @@
+{
+  "id": "2026-12-01T03-23-25-078Z-th_np15_gen-apnd",
+  "created_at": "2026-12-01T03:23:25.078Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Hashprice: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/71083\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/71083\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}.",
+    "BTC price: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/4433\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/4433\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}.",
+    "Power price: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/6268\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/6268\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}."
+  ],
+  "inputs": {
+    "block_height": 978268,
+    "interval_start": "2026-12-01T03:00:00Z",
+    "hashprice_sats_per_ph_day": null,
+    "btc_usd": null,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "Hashprice: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/71083\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/71083\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 978268
+          }
+        },
+        "direct_miner": "71083",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1745,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/71083\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/71083\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 978268
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1448,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "request": {
+            "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+            "params": {
+              "block_height": 978268
+            }
+          },
+          "direct_miner": "67002",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1996,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/67002\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/67002\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        },
+        {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "request": {
+            "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+            "params": {
+              "block_height": 978268
+            }
+          },
+          "direct_miner": "1900999013",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1976,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/1900999013\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/1900999013\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "BTC price: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/4433\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/4433\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "direct_miner": "4433",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 672,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/4433\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/4433\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1781,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "CRYPTO_PRICE_USD",
+          "request": {
+            "intent": "CRYPTO_PRICE_USD",
+            "params": {
+              "symbol": "BTC"
+            }
+          },
+          "direct_miner": "4283",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 798,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/4283\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/4283\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        },
+        {
+          "intent": "CRYPTO_PRICE_USD",
+          "request": {
+            "intent": "CRYPTO_PRICE_USD",
+            "params": {
+              "symbol": "BTC"
+            }
+          },
+          "direct_miner": "32005",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 2213,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/32005\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/32005\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "Power price: Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/6268\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/6268\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-12-01T03:00:00Z"
+          }
+        },
+        "direct_miner": "6268",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 644,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/6268\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/6268\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-12-01T03:00:00Z"
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1577,
+        "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_NP15_GEN-APND",
+              "interval_start": "2026-12-01T03:00:00Z"
+            }
+          },
+          "direct_miner": "7319205",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 2088,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/7319205\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/7319205\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        },
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_NP15_GEN-APND",
+              "interval_start": "2026-12-01T03:00:00Z"
+            }
+          },
+          "direct_miner": "20260828",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 2157,
+          "error": "Failed to create payment payload: No network/scheme registered for x402 version: 2 which comply with the payment requirements. {\"x402Version\":2,\"paymentRequirements\":[{\"amount\":\"10000\",\"asset\":\"0x036CbD53842c5426634e7929541eC2318f3dCF7e\",\"extra\":{\"name\":\"USDC\",\"version\":\"2\"},\"maxTimeoutSeconds\":60,\"network\":\"eip155:84532\",\"payTo\":\"0xC0A3FB6d3F1f4B54617d29ffbdA4663Af5F96e2e\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"asset\":\"4zMMC9srt5Ri5X14GAgXhaHii3GnPAEERYPJgZJDncDU\",\"extra\":{\"feePayer\":\"2wKupLR9q6wXYppw8Gr2NvWxKBUqm4PPJKkQfoxHDBg4\"},\"maxTimeoutSeconds\":60,\"network\":\"solana:EtWTRABZaYq6iMfeYKouRu166VU2xqa1\",\"payTo\":\"G53EbeTZSNsAn7bj6iMFUQnq3zpDdEbHhKkPRywo8bix\",\"scheme\":\"exact\"},{\"amount\":\"10000\",\"extra\":{\"description\":\"Charged to the caller's Telegraph escrow balance in the next ledger block. Fund it once with LedgerFacet.depositUSDC(amount); no per-request settlement.\",\"message\":\"Telegraph Escrow Payment\\n\\nWallet: {from}\\nPay To: 0x72a70e949362670bf8bcead24efc5b8f950aa08b\\nNetwork: eip155:11155111\\nAmount: 10000 uUSDC\\nResource: /v1/ask/20260828\\nNonce: {nonce}\\nValid After: {validAfter}\\nValid Before: {validBefore}\",\"resource\":\"/v1/ask/20260828\",\"signWith\":\"personal_sign (EIP-191)\"},\"network\":\"eip155:11155111\",\"payTo\":\"0x72a70e949362670bf8bcead24efc5b8f950aa08b\",\"scheme\":\"escrow\"}],\"x402Versions\":[2],\"networks\":[\"eip155:11155111\"],\"schemes\":[\"exact\"]}",
+          "unconfirmed": true
+        }
+      ]
+    }
+  ],
+  "paid_requests": 0,
+  "total_cost_usd": 0,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x03057ef8208dd0a5a8cf86c89208373f63acd57a3cfa5d07106658a976e6b868",
+  "signature": "0x293f0aa02257b55a49f3aacc4af826dfc6a88ddd44535c809c6643fd853941e75360f210e8cc1a9b923a0c0000662c6edd8c3f7eb236cf20765d0336c14a9a6b1c"
+}

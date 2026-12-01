@@ -1,0 +1,173 @@
+{
+  "id": "2026-11-27T05-33-14-665Z-th_sp15_gen-apnd",
+  "created_at": "2026-11-27T05:33:14.665Z",
+  "site": {
+    "name": "Sample site, SP15 25 MW",
+    "node": "TH_SP15_GEN-APND",
+    "megawatts": 25,
+    "efficiency_j_per_th": 17,
+    "opex_usd_per_mwh": 8,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Power price: the answer of $41.89/MWh is far from the real-time price the operator published for that hour ($33.72/MWh for the first interval and $34.06/MWh on average so far; CAISO OASIS PRC_INTVL_LMP (real-time market, 5-minute intervals)), so no call is made on it."
+  ],
+  "inputs": {
+    "block_height": 977754,
+    "interval_start": "2026-11-27T05:00:00Z",
+    "hashprice_sats_per_ph_day": 46767,
+    "btc_usd": 61778.395,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "flag": "ok",
+      "summary": "46,767 sats per PH/s per day at block 977754.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 977754
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "hashprice_sats_per_ph_day": 46767,
+          "block_height": 977754,
+          "hashrate_eh_s": 965.1,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x766fa610e223b1a49ab7f0e6b6d57585cbdc58a85c007d5d69824b89b587e819",
+        "receipt": {
+          "receipt_hash": "0x21bc4c3ebad1f9f3ad29eefa1de3ea16a7078e2c6c144963c21a06a1189ab33d",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6121",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 64,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795757597
+        },
+        "duration_ms": 3310,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $61,778.395.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "32002",
+        "miner_name": "Coinbase Spot Price",
+        "result": {
+          "price_usd": 61778.395
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x949a45c7e380a8cf143b1a1c74e87fa548ca848b160478cf0854e2a903cb989a",
+        "receipt": {
+          "receipt_hash": "0x7eea8ebeb5b32c105b9040f8fa81c134aba016566a5aa633c1c61ad949366cde",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "2864",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 64,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795757597
+        },
+        "duration_ms": 2591,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "flag": "unverified",
+      "summary": "Power price: the answer of $41.89/MWh is far from the real-time price the operator published for that hour ($33.72/MWh for the first interval and $34.06/MWh on average so far; CAISO OASIS PRC_INTVL_LMP (real-time market, 5-minute intervals)), so no call is made on it.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "interval_start": "2026-11-27T05:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "lmp_usd_per_mwh": 41.89,
+          "node_or_zone": "TH_SP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-27T05:00:00-00:00",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xb485c012be1b9d01487c8d7dce6c4494ff29229db8458f38d88d8c8590297d43",
+        "receipt": {
+          "receipt_hash": "0xe1d4be7652abfd3d24aaeab07be281425afeb31f36de8f5ece61c3e2df011ed5",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6121",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 64,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795757602
+        },
+        "duration_ms": 7545,
+        "error": null
+      }
+    }
+  ],
+  "paid_requests": 3,
+  "total_cost_usd": 0.03,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0xfd31f54426709df5eb8da6d7ada19ec6f141d2de4a463567322332a440910725",
+  "signature": "0xa7f87a06d52e8e11bf5055f2a02cb7cbeeac98c5829bd1cebd7a9c4cf89a22232a49afd4b8cc5c050eb19373b1cdb79c4f72ea2dbe11eec97292f611cf0ff64e1b"
+}

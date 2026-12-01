@@ -1,0 +1,311 @@
+{
+  "id": "2026-11-29T04-16-19-693Z-th_sp15_gen-apnd",
+  "created_at": "2026-11-29T04:16:19.693Z",
+  "site": {
+    "name": "Sample site, SP15 25 MW",
+    "node": "TH_SP15_GEN-APND",
+    "megawatts": 25,
+    "efficiency_j_per_th": 17,
+    "opex_usd_per_mwh": 8,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Power price: the answer of $45.65/MWh is far from the real-time price the operator published for that hour ($67.5/MWh for the first interval and $66.91/MWh on average so far; CAISO OASIS PRC_INTVL_LMP (real-time market, 5-minute intervals)), so no call is made on it."
+  ],
+  "inputs": {
+    "block_height": 978016,
+    "interval_start": "2026-11-29T04:00:00Z",
+    "hashprice_sats_per_ph_day": 43372.364332,
+    "btc_usd": 59264,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "flag": "ok",
+      "summary": "43,372.364 sats per PH/s per day at block 978016.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 978016
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "71083",
+        "miner_name": "Bitcoin Block Hashprice",
+        "result": {
+          "hashprice_sats_per_ph_day": 43372.364332,
+          "block_height": 978016,
+          "hashrate_eh_s": 1038.587079,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xb41fda4b454c5dec4e92680e24c6874e01907470f044e2bd3a2a9ef00f1261ed",
+        "receipt": {
+          "receipt_hash": "0x8a03dbdd7a3a20c5c97862bcc59cdd26f4aeba488510ebb41f1ddb6ff9d37f81",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "4859",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795925794
+        },
+        "duration_ms": 14765,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $59,264.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "32003",
+        "miner_name": "Kraken Spot Price",
+        "result": {
+          "price_usd": 59264
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xab72ff63daa28366c4aa05c8ad566d2d94b54b05fdf3c84caa06bd79f009c895",
+        "receipt": {
+          "receipt_hash": "0xbfdc23098e7612e25dd8c6c7177e4ccb4383034ac6cc83ed1885bfd555968ad7",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "2865",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795925785
+        },
+        "duration_ms": 5935,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "attempts": 5,
+      "flag": "unverified",
+      "summary": "Power price: the answer of $45.65/MWh is far from the real-time price the operator published for that hour ($67.5/MWh for the first interval and $66.91/MWh on average so far; CAISO OASIS PRC_INTVL_LMP (real-time market, 5-minute intervals)), so no call is made on it.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "interval_start": "2026-11-29T04:00:00Z"
+          }
+        },
+        "direct_miner": "20260828",
+        "ok": true,
+        "status": 200,
+        "miner_id": "20260828",
+        "miner_name": "PREFLIGHT Infrastructure Signals",
+        "result": {
+          "lmp_usd_per_mwh": 45.64909,
+          "node_or_zone": "TH_SP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-29T04:00:00.000Z",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x91dc247b111d3e795f78b6431f57dc504fe587dbf802d15c7dabbd6972ccfd36",
+        "receipt": {
+          "receipt_hash": "0xed503b9eb4a4eb021c80445043a930abcd4fb73eed439a182d5e3c718002b228",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6215",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795925815
+        },
+        "duration_ms": 4609,
+        "error": null
+      },
+      "superseded": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "interval_start": "2026-11-29T04:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "lmp_usd_per_mwh": 45.65,
+          "node_or_zone": "TH_SP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-29T04:00:00-00:00",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xa25606e91f8768577d99bac6c7edfdc2479a9468fa998d36d8ce4cd2f933fe4e",
+        "receipt": {
+          "receipt_hash": "0xa6fdb5888d1eb32bb813bf52024a7dd4272b98464a8bb2a3969d4863f9e82cf2",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6121",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795925795
+        },
+        "duration_ms": 15820,
+        "error": null
+      },
+      "also_tried": [
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_SP15_GEN-APND",
+              "interval_start": "2026-11-29T04:00:00Z"
+            }
+          },
+          "direct_miner": "7319205",
+          "ok": true,
+          "status": 200,
+          "miner_id": "7319205",
+          "miner_name": "Telegraph Provider (CAISO, NYISO, MISO grid prices)",
+          "result": {
+            "lmp_usd_per_mwh": 45.64909,
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "market": "CAISO day-ahead hourly LMP (DAM)",
+            "interval_start": "2026-11-29T04:00:00Z",
+            "currency": "USD"
+          },
+          "field_status": {
+            "lmp_usd_per_mwh": "ok",
+            "node_or_zone": "ok",
+            "market": "ok",
+            "interval_start": "ok",
+            "currency": "ok"
+          },
+          "cost_usd": 0.01,
+          "signal_hash": "0xc631da4b74f56a6db1c79dda3e72d654f038051f2a4dbf703b697df323fcc38f",
+          "receipt": {
+            "receipt_hash": "0x294497d6daf0665bb8b82b0a6d804b0dc1eb2b7689f39c2ebecc4d1f76ca24d2",
+            "rail": "escrow",
+            "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+            "miner": "6129",
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 77,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795925801
+          },
+          "duration_ms": 4372,
+          "error": null
+        },
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_SP15_GEN-APND",
+              "interval_start": "2026-11-29T04:00:00Z"
+            }
+          },
+          "direct_miner": "714107",
+          "ok": true,
+          "status": 200,
+          "miner_id": "714107",
+          "miner_name": "ZK CAISO Day-Ahead Hub Prices Plus",
+          "result": {
+            "lmp_usd_per_mwh": 45.64909,
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "market": "DAM",
+            "interval_start": "2026-11-29T04:00:00Z",
+            "currency": "USD"
+          },
+          "field_status": {
+            "lmp_usd_per_mwh": "ok",
+            "node_or_zone": "ok",
+            "market": "ok",
+            "interval_start": "ok",
+            "currency": "ok"
+          },
+          "cost_usd": 0.01,
+          "signal_hash": "0x6ea87e5b2da0e5c7911d52ac0ea803bcf0fd6e8f0f28ecaf83f941fed0cf85bd",
+          "receipt": {
+            "receipt_hash": "0x599788270586fb442ab7cbfc00408a53b17eac8260712f13af0a88bf314165c9",
+            "rail": "escrow",
+            "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+            "miner": "6094",
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "amount_uusdc": "10000",
+            "epoch_id": 77,
+            "settlement": "epoch",
+            "chain": "telegraph",
+            "timestamp": 1795925805
+          },
+          "duration_ms": 4389,
+          "error": null
+        }
+      ]
+    }
+  ],
+  "paid_requests": 6,
+  "total_cost_usd": 0.06,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x3473d1f0323eeffa4aff4f8b0927bc19d03caeeb909696df04eeb87df343aae7",
+  "signature": "0x690eb158b362f82a0c0c1859de29f0b89ca6ae49c49f21ec04e7703dfd381bb361e768aad999a77c671f8d5d6961259e571c620563ebf4b6732408043b8056191c"
+}

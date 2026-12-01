@@ -1,0 +1,33 @@
+{
+  "_comment": "Listing desk network config. Chain, token, node and price caps are config, not code: point DESK_CONFIG at desk/config.mainnet.example.json (with real values) to move to mainnet.",
+  "network": "eip155:11155111",
+  "chainId": 11155111,
+  "networkLabel": "Ethereum Sepolia testnet",
+  "testnet": true,
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "usdc": "0xcc194e1a843B658526D0D5C431f670028582Ae17",
+  "usdcAlternates": [
+    "0x1c7D4B196Cb0C7B01d743Fbc6116a902379C7238"
+  ],
+  "_usdc": "The node's Sepolia x402 offer has switched between the public-mint test USDC (0xcc19\u2026Ae17, offered again since 2026-11-18) and Circle's Sepolia USDC (0x1c7D\u20267238, 2026-11-17). Both are allowed so a switch doesn't stop payments; the wallet pays in whichever the offer names.",
+  "usdcSymbol": "test USDC",
+  "node": "https://devnode.telegraphprotocol.com",
+  "rpc": "https://ethereum-sepolia-rpc.publicnode.com",
+  "explorer": "https://sepolia.etherscan.io",
+  "maxPerCallUusdc": "50000",
+  "budgetPerReviewUusdc": 3000000,
+  "excludeMiners": [
+    "1900999043"
+  ],
+  "_excludeMiners": "Miners never picked for a second opinion. 1900999043 uses our former slug, name and URL from another wallet and declares only one intent, so its answers cannot be attributed to us.",
+  "relatedMiners": [
+    "20260828"
+  ],
+  "_relatedMiners": "Our own Provider. It competes on score like any other miner; every answer it serves is labelled related party, and such use is never claimed as independent demand.",
+  "maxRunsPerHour": 12,
+  "relatedHosts": [
+    "https://preflight-ssl-verification.vercel.app"
+  ],
+  "payment": "auto",
+  "_payment": "Asks are paid from the agent wallet's Telegraph escrow deposit (5 test USDC, tx 0xe9094982e7eaa4d0fd5f997c5d1b28ee275edecfe31b4b10674e9291423b864e), falling back to x402 if escrow refuses; per-request x402 settlement at facilitator.x402.rs had been timing out since 2026-11-18."
+}

@@ -1,0 +1,187 @@
+{
+  "id": "2026-11-19T03-21-03-609Z-th_np15_gen-apnd",
+  "created_at": "2026-11-19T03:21:03.609Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Hashprice: fetch failed.",
+    "BTC price: fetch failed.",
+    "Power price: fetch failed."
+  ],
+  "inputs": {
+    "block_height": 976516,
+    "interval_start": "2026-11-19T03:00:00Z",
+    "hashprice_sats_per_ph_day": null,
+    "btc_usd": null,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "Hashprice: fetch failed.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 976516
+          }
+        },
+        "direct_miner": "67010",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 43462976,
+        "error": "fetch failed",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 976516
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 30779,
+        "error": "payment required"
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "BTC price: fetch failed.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "direct_miner": "4433",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 43461817,
+        "error": "fetch failed",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 30493,
+        "error": "payment required"
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "Power price: fetch failed.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-19T03:00:00Z"
+          }
+        },
+        "direct_miner": "92881",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 43462990,
+        "error": "fetch failed",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-19T03:00:00Z"
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 30582,
+        "error": "payment required"
+      }
+    }
+  ],
+  "paid_requests": 0,
+  "total_cost_usd": 0,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x105f4461484a4c936aac1046993b30624cfb539edfcd075b30c2e29546fb2e16",
+  "signature": "0xacccda80e841903670a760e34c2a3c00aa4d61495d7eaaaa796a50bfc45748db5c5d55badb053ee286945643b850af958fb60ab5e69f34a20d22694e0d29a91c1b"
+}

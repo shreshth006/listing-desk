@@ -1,0 +1,120 @@
+{
+  "id": "2026-11-17T15-22-04-984Z-th_np15_gen-apnd",
+  "created_at": "2026-11-17T15:22:04.984Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Hashprice: payment required.",
+    "BTC price: payment required.",
+    "Power price: payment required."
+  ],
+  "inputs": {
+    "block_height": 976287,
+    "interval_start": "2026-11-17T15:00:00Z",
+    "hashprice_sats_per_ph_day": null,
+    "btc_usd": null,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "Hashprice: payment required.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 976287
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1647,
+        "error": "payment required"
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "BTC price: payment required.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 3356,
+        "error": "payment required"
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "attempts": 9,
+      "flag": "unverified",
+      "summary": "Power price: payment required.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-17T15:00:00Z"
+          }
+        },
+        "ok": false,
+        "status": 402,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1256,
+        "error": "payment required"
+      }
+    }
+  ],
+  "paid_requests": 0,
+  "total_cost_usd": 0,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0xcef02db8259360329b6510a76f522c8aaaa5c27f645518ba1ddb4e2d2064d16a",
+  "signature": "0x3df2ab72dcab33f638dcf0119e732f79a944f3d35a48e803e433aa426a6cb511107ae5df3995540d194528ca4edd394b8d60bd3192f2c35c72756beb57c79cf31b"
+}

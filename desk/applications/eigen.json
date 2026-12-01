@@ -1,0 +1,11 @@
+{
+  "project": "EigenLayer",
+  "symbol": "EIGEN",
+  "chain": "ethereum",
+  "contract": "0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83",
+  "issuer": "Eigen Foundation",
+  "treasury": [],
+  "pool": "EIGEN/WETH 0.3% Uniswap V3",
+  "social": "@eigenlayer",
+  "website": "https://eigenfoundation.org"
+}

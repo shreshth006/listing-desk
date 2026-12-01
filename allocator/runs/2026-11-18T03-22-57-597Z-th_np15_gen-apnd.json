@@ -1,0 +1,330 @@
+{
+  "id": "2026-11-18T03-22-57-597Z-th_np15_gen-apnd",
+  "created_at": "2026-11-18T03:22:57.597Z",
+  "site": {
+    "name": "Sample site, NP15 50 MW with an AI lease",
+    "node": "TH_NP15_GEN-APND",
+    "megawatts": 50,
+    "efficiency_j_per_th": 21,
+    "opex_usd_per_mwh": 10,
+    "lease_usd_per_mwh": 95,
+    "sample": true
+  },
+  "call": "HOLD",
+  "reasons": [
+    "Holding the last setpoint: no call is made on an unverified input.",
+    "Hashprice: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false..",
+    "BTC price: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false..",
+    "Power price: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.."
+  ],
+  "inputs": {
+    "block_height": 976367,
+    "interval_start": "2026-11-18T03:00:00Z",
+    "hashprice_sats_per_ph_day": null,
+    "btc_usd": null,
+    "lmp_usd_per_mwh": null
+  },
+  "economics": null,
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "Hashprice: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false..",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 976367
+          }
+        },
+        "direct_miner": "190089",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1344,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 976367
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 463,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "request": {
+            "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+            "params": {
+              "block_height": 976367
+            }
+          },
+          "direct_miner": "67007",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1522,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        },
+        {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "request": {
+            "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+            "params": {
+              "block_height": 976367
+            }
+          },
+          "direct_miner": "67010",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1559,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "BTC price: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false..",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "direct_miner": "7320",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1424,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 430,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "CRYPTO_PRICE_USD",
+          "request": {
+            "intent": "CRYPTO_PRICE_USD",
+            "params": {
+              "symbol": "BTC"
+            }
+          },
+          "direct_miner": "190069",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1403,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        },
+        {
+          "intent": "CRYPTO_PRICE_USD",
+          "request": {
+            "intent": "CRYPTO_PRICE_USD",
+            "params": {
+              "symbol": "BTC"
+            }
+          },
+          "direct_miner": "32002",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1411,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        }
+      ]
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "attempts": 4,
+      "flag": "unverified",
+      "summary": "Power price: Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false..",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-18T03:00:00Z"
+          }
+        },
+        "direct_miner": "190131",
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 1642,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "superseded": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_NP15_GEN-APND",
+            "interval_start": "2026-11-18T03:00:00Z"
+          }
+        },
+        "ok": false,
+        "status": 0,
+        "miner_id": null,
+        "miner_name": null,
+        "result": null,
+        "field_status": null,
+        "cost_usd": null,
+        "signal_hash": null,
+        "receipt": null,
+        "duration_ms": 424,
+        "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+        "unconfirmed": true
+      },
+      "also_tried": [
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_NP15_GEN-APND",
+              "interval_start": "2026-11-18T03:00:00Z"
+            }
+          },
+          "direct_miner": "20260828",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1717,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        },
+        {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "request": {
+            "intent": "GRID_POWER_PRICE_GENERAL",
+            "params": {
+              "node_or_zone": "TH_NP15_GEN-APND",
+              "interval_start": "2026-11-18T03:00:00Z"
+            }
+          },
+          "direct_miner": "714106",
+          "ok": false,
+          "status": 0,
+          "miner_id": null,
+          "miner_name": null,
+          "result": null,
+          "field_status": null,
+          "cost_usd": null,
+          "signal_hash": null,
+          "receipt": null,
+          "duration_ms": 1400,
+          "error": "Failed to create payment payload: All payment requirements were rejected by spendControls: only default assets or entries in spendControls.allowedAssets are allowed. Add an allowedAssets entry for non-default tokens, set allowedAssets: true, or set spendControls: false.",
+          "unconfirmed": true
+        }
+      ]
+    }
+  ],
+  "paid_requests": 0,
+  "total_cost_usd": 0,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0xccfc39f094e1cee3b5aee726ef2b284b035a16f0ca0efada061f8f31a9e114de",
+  "signature": "0x7d48a4dfe6be5aad5f9ea20282c1e1bbcebbab8fff5f2325964c3ed1fedd3cb604fd1fcc844b95545889c8344001f2ff5b8a0dedf6b8b883e5556050cd33d1491b"
+}

@@ -1,0 +1,178 @@
+{
+  "id": "2026-11-29T04-22-59-369Z-th_sp15_gen-apnd",
+  "created_at": "2026-11-29T04:22:59.369Z",
+  "site": {
+    "name": "Sample site, SP15 25 MW",
+    "node": "TH_SP15_GEN-APND",
+    "megawatts": 25,
+    "efficiency_j_per_th": 17,
+    "opex_usd_per_mwh": 8,
+    "sample": true
+  },
+  "call": "HASH",
+  "reasons": [
+    "Hashing nets $9.37/MWh: $63.02 of revenue against $45.65 of power and $8.00 of other cost."
+  ],
+  "inputs": {
+    "block_height": 978016,
+    "interval_start": "2026-11-29T04:00:00Z",
+    "hashprice_sats_per_ph_day": 43372.364332,
+    "btc_usd": 59284.5,
+    "lmp_usd_per_mwh": 45.65
+  },
+  "economics": {
+    "revenue_usd_per_mwh": 63.02,
+    "margin_hash_usd_per_mwh": 9.37,
+    "margin_lease_usd_per_mwh": null,
+    "breakeven_power_usd_per_mwh": 55.02,
+    "best_usd_per_hour": 234.31
+  },
+  "findings": [
+    {
+      "check": "Hashprice",
+      "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+      "flag": "ok",
+      "summary": "43,372.364 sats per PH/s per day at block 978016.",
+      "purchase": {
+        "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+        "request": {
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "params": {
+            "block_height": 978016
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "71083",
+        "miner_name": "Bitcoin Block Hashprice",
+        "result": {
+          "hashprice_sats_per_ph_day": 43372.364332,
+          "block_height": 978016,
+          "hashrate_eh_s": 1038.587079,
+          "hashprice_usd_per_ph_day": null
+        },
+        "field_status": {
+          "hashprice_sats_per_ph_day": "ok",
+          "block_height": "ok",
+          "hashrate_eh_s": "ok",
+          "hashprice_usd_per_ph_day": "missing"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x573165b5f1b32502b12cc7998322ad61a71fe5ff9adffce165a64150a0df6f8d",
+        "receipt": {
+          "receipt_hash": "0x9e9410f93930cecc9a20679df48cf7daa52056eb3a82c75655907f1fbcc40e2f",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "4859",
+          "intent": "MINING_HASHPRICE_VERIFY_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795926194
+        },
+        "duration_ms": 15107,
+        "error": null
+      }
+    },
+    {
+      "check": "BTC price",
+      "intent": "CRYPTO_PRICE_USD",
+      "flag": "ok",
+      "summary": "BTC at $59,284.5.",
+      "purchase": {
+        "intent": "CRYPTO_PRICE_USD",
+        "request": {
+          "intent": "CRYPTO_PRICE_USD",
+          "params": {
+            "symbol": "BTC"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "32003",
+        "miner_name": "Kraken Spot Price",
+        "result": {
+          "price_usd": 59284.5
+        },
+        "field_status": {
+          "price_usd": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0x2680db7c91bb9921869c0a615e9692fa0f6d32239d4e0ef9329f3dd392ff82b0",
+        "receipt": {
+          "receipt_hash": "0x1ed2a68caad50088054284f2eb65115e15c3d2d79e124bcb9dc493556a83d5e1",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "2865",
+          "intent": "CRYPTO_PRICE_USD",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795926183
+        },
+        "duration_ms": 4376,
+        "error": null
+      }
+    },
+    {
+      "check": "Power price",
+      "intent": "GRID_POWER_PRICE_GENERAL",
+      "flag": "ok",
+      "summary": "$45.65/MWh at TH_SP15_GEN-APND for the hour starting 2026-11-29T04:00:00Z.",
+      "purchase": {
+        "intent": "GRID_POWER_PRICE_GENERAL",
+        "request": {
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "params": {
+            "node_or_zone": "TH_SP15_GEN-APND",
+            "interval_start": "2026-11-29T04:00:00Z"
+          }
+        },
+        "ok": true,
+        "status": 200,
+        "miner_id": "9002",
+        "miner_name": "TxLens",
+        "result": {
+          "lmp_usd_per_mwh": 45.65,
+          "node_or_zone": "TH_SP15_GEN-APND",
+          "market": "DAM",
+          "interval_start": "2026-11-29T04:00:00-00:00",
+          "currency": "USD"
+        },
+        "field_status": {
+          "lmp_usd_per_mwh": "ok",
+          "node_or_zone": "ok",
+          "market": "ok",
+          "interval_start": "ok",
+          "currency": "ok"
+        },
+        "cost_usd": 0.01,
+        "signal_hash": "0xe2a1edd4c6e35d367734198bc07d1b23ddd18dede8e2d6b31df284bfd0ba9eca",
+        "receipt": {
+          "receipt_hash": "0x4ca0b3872a9bb327f8e2106e427820a56f1b382bc398fc13c5ca3e041f1d8dbf",
+          "rail": "escrow",
+          "payer": "0x9b3c9555c28ca6cc1d07085d5fe81d9d229f0975",
+          "miner": "6121",
+          "intent": "GRID_POWER_PRICE_GENERAL",
+          "amount_uusdc": "10000",
+          "epoch_id": 77,
+          "settlement": "epoch",
+          "chain": "telegraph",
+          "timestamp": 1795926190
+        },
+        "duration_ms": 10506,
+        "error": null
+      }
+    }
+  ],
+  "paid_requests": 3,
+  "total_cost_usd": 0.03,
+  "network": "eip155:11155111",
+  "network_label": "Ethereum Sepolia testnet",
+  "boundary": "Testnet: payments are Ethereum Sepolia test USDC with no monetary value. Miner answers are real; settlement is on a test network.",
+  "agent": "0x9B3c9555c28CA6cc1D07085d5fE81D9d229f0975",
+  "memo_hash": "0x4398f6272d91bb53f8cd50bc6b771d7bdc5eff74770e775c04456d3de30632aa",
+  "signature": "0x0f8ca82bea46f4f05b8b73336fc93586d92d211304a9971aa9efe3e35a3e65de747ab8d7b09ba1ebe0a641139c6243d503b518bc3c112a4fd6f8da78b15f448e1c"
+}
