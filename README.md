@@ -38,7 +38,7 @@ npm run diligence:run -- <subject>.json
 
 - Testnet only. Test USDC has no monetary value.
 - Our own miner, PREFLIGHT (20260828), competes for these asks like any other provider. Wherever it answers, the answer is labelled **related party**.
-- Since 30 Nov about 23:45 UTC, the node has refused this wallet's escrow asks with "insufficient escrow for delivery", despite a fresh deposit (tx 0xc064491a…3757). Runs in that window hold with nothing bought, and they are kept in the records.
+- Between about 23:45 UTC on 30 Nov and 09:18 UTC on 1 Dec, this wallet's escrow was empty on the current Diamond (`0x72a70e94…aa08b`): a top-up had gone to the retired Diamond by mistake. Runs in that window hold with nothing bought, and they are kept in the records. Paid runs resumed at 09:18 UTC after a deposit to the current Diamond (tx 0x45ccaf75…8564).
 
 ## Related
 
