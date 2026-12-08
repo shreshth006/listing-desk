@@ -1,17 +1,15 @@
 {
-  "name": "preflight-apps",
+  "name": "listing-desk",
   "version": "0.1.0",
   "private": false,
   "type": "module",
-  "description": "Counterparty Check, Listing Desk and Allocation Agent: agents that buy ranked Telegraph intelligence with receipts before they act",
+  "description": "Listing Desk: checks a token before an exchange lists it, buying each fact through Telegraph with a receipt",
   "engines": {
     "node": ">=22"
   },
   "scripts": {
     "test": "vitest run tests/unit",
-    "allocator:run": "tsx scripts/allocator-run.ts allocator/sites/*.json",
     "desk:review": "tsx scripts/desk-review.ts",
-    "diligence:run": "tsx scripts/diligence-run.ts",
     "typecheck": "tsc --noEmit -p ."
   },
   "dependencies": {
